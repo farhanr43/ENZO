@@ -21,7 +21,6 @@ It is designed as a **desktop assistant for Windows** with a clean UI and respon
 ## 🖥️ Platform
 
 - **Windows 10 / 11**
-- 
 ---
 
 ## 🛠️ Technologies Used
@@ -36,7 +35,7 @@ It is designed as a **desktop assistant for Windows** with a clean UI and respon
 
 ---
 
-🎙️ Voice Command Guide
+## 🎙️ Voice Command Guide
 
 ENZO responds to natural voice commands to control your system, browser, and utilities.
 
@@ -50,7 +49,7 @@ ENZO responds to natural voice commands to control your system, browser, and uti
 | **how are you**     | Assistant status reply            |
 | **who created you** | Creator information               |
 
-🌐 Browser Control
+##  🌐 Browser Control
 
 | Command                    | Action                          |
 | -------------------------- | ------------------------------- |
@@ -71,7 +70,7 @@ ENZO responds to natural voice commands to control your system, browser, and uti
 | **previous tab**           | Switch to previous tab          |
 | **next tab**               | Switch to next tab              |
 
-🔍 Search & Information
+## 🔍 Search & Information
 
 | Command                      | Action                            |
 | ---------------------------- | --------------------------------- |
@@ -82,7 +81,7 @@ ENZO responds to natural voice commands to control your system, browser, and uti
 | **youtube search <query>**   | Search YouTube                    |
 | **open youtube**             | Ask what to play on YouTube       |
 
-🖥️ System Control
+## 🖥️ System Control
 
 | Command                  | Action                  |
 | ------------------------ | ----------------------- |
@@ -99,7 +98,7 @@ ENZO responds to natural voice commands to control your system, browser, and uti
 | **take screenshot**      | Take a screenshot       |
 | **my ip**                | Speak public IP address |
 
-🔊 Volume & Media Control
+## 🔊 Volume & Media Control
 
 | Command                         | Action             |
 | ------------------------------- | ------------------ |
@@ -110,7 +109,7 @@ ENZO responds to natural voice commands to control your system, browser, and uti
 | **hit f** / **fullscreen**      | Toggle fullscreen  |
 | **escape** / **back**           | Press ESC key      |
 
-🖱️ Mouse & Screen Control
+## 🖱️ Mouse & Screen Control
 
 | Command                 | Action                  |
 | ----------------------- | ----------------------- |
@@ -120,7 +119,7 @@ ENZO responds to natural voice commands to control your system, browser, and uti
 | **app open <app name>** | Open Windows app        |
 | **type <text>**         | Type text automatically |
 
-🧮 Utilities
+## 🧮 Utilities
 
 | Command                    | Action                              |
 | -------------------------- | ----------------------------------- |
