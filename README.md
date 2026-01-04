@@ -35,6 +35,15 @@ It is designed as a **desktop assistant for Windows** with a clean UI and respon
 
 ---
 
+## 👤 Author
+📌 Developer: **Farhan Rahman**  
+🌐 GitHub: [farhanr43](https://github.com/farhanr43)  
+📘 Facebook: [Farhan](https://www.facebook.com/farhan0043)  
+
+---
+
+### ⭐ If this project helps you, kindly star the repo!
+
 ## 🎙️ Voice Command Guide
 
 ENZO responds to natural voice commands to control your system, browser, and utilities.
