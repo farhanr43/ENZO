@@ -1,0 +1,7 @@
+pyttsx3
+SpeechRecognition
+pyautogui
+opencv-python
+requests
+wikipedia
+pywhatkit
