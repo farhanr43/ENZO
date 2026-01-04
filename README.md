@@ -18,7 +18,7 @@ It is designed as a **desktop assistant for Windows** with a clean UI and respon
 
 ---
 
-## 📥 Download EndTube 
+## 📥 Download ENZO 
 
 **Download:** [Click Here to Download ENZO](https://github.com/farhanr43/ENZO/releases))
 
